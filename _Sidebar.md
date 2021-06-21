@@ -5,3 +5,7 @@
 **Installation**
 
 * [Installation](https://github.com/KeremDlkmn/appstore-profile-scraper/wiki/Installation)
+
+**How to Use**
+
+* [Usage](https://github.com/KeremDlkmn/appstore-profile-scraper/wiki/Usage)
