@@ -9,3 +9,4 @@
 **How to Use**
 
 * [Usage](https://github.com/KeremDlkmn/appstore-profile-scraper/wiki/Usage)
+* [Details](https://github.com/KeremDlkmn/appstore-profile-scraper/wiki/Details)
