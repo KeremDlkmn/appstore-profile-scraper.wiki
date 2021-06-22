@@ -13,4 +13,4 @@
 
 **Developers**
 
-* Coding Rules
+* [Coding Rules](https://github.com/KeremDlkmn/appstore-profile-scraper/wiki/Coding-Rules)
